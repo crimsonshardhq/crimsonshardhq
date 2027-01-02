@@ -1,6 +1,6 @@
-# Hey there, I'm crimsonshardhq 👋
+# Hey there, I'm Adam Salazar 👋
 
-Open-source enthusiast. I like small repos and honest READMEs — one commit at a time. Based in Semarang.
+Open-source enthusiast. I like small repos and honest READMEs — one commit at a time. Based in Semarang, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Open-source enthusiast. I like small repos and honest READMEs — one commit at 
         <li>⚡ Fun fact: I learn a new tool by breaking it first</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Nim-eab308?style=for-the-badge&logo=nim&logoColor=white" alt="Nim" />
-        <img src="https://img.shields.io/badge/nimble-eab308?style=for-the-badge&logoColor=white" alt="nimble" />
-        <img src="https://img.shields.io/badge/Jester-eab308?style=for-the-badge&logoColor=white" alt="Jester" />
-        <img src="https://img.shields.io/badge/Karax-eab308?style=for-the-badge&logoColor=white" alt="Karax" />
+        <img src="https://img.shields.io/badge/SQLite-72b7dd?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/sqlite--utils-72b7dd?style=for-the-badge&logoColor=white" alt="sqlite-utils" />
+        <img src="https://img.shields.io/badge/JSON1-72b7dd?style=for-the-badge&logoColor=white" alt="JSON1" />
+        <img src="https://img.shields.io/badge/Litestream-72b7dd?style=for-the-badge&logoColor=white" alt="Litestream" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Open-source enthusiast. I like small repos and honest READMEs — one commit at 
 
 **Currently**
 
-- 📉 cutting an endpoint's latency
-- 🧵 threading through old logs
-- 🚲 cycling to clear my head
+- 🐛 chasing a bug that only shows up on Fridays
+- 📚 rereading the parts I skipped
+- 🏃 a short run to clear the head
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/crimsonshardhq?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/crimsonshardhq"><img src="https://img.shields.io/badge/GitHub-@crimsonshardhq-eab308?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/crimsonshardhq"><img src="https://img.shields.io/badge/GitHub-@crimsonshardhq-72b7dd?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Drop a star if any of my repos helps you.</sub>
+<sub>Glad this page found you — always happy to pair on something concrete.</sub>
